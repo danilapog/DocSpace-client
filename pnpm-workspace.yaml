@@ -191,7 +191,7 @@ overrides:
   sharp: "0.35.5"
   # Guards against ui-kit drift until its peer range matches; every manifest
   # now pins 8.3.0 directly, so this can be dropped afterwards
-  react-router: "8.3.0"
+  react-router: "8.5.1"
   # nx (23.2.1 included) pins smol-toml 1.6.1 exactly; drop once nx lifts it
   smol-toml: "^1.7.1"
   # @vitest/ui still asks for fflate ^0.8.2; pins the patched 0.8.x
