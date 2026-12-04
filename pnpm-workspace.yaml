@@ -165,7 +165,7 @@ overrides:
   # failed with "decodeComponent is not a function". query-string 9 is ESM and
   # could take it, but that is a two-major upgrade of a parser used across
   # client and shared, and 9.x still declares ^0.4.1 itself. Revisit together.
-  ws: ">=8.21.0"
+  ws: ">=8.23.0"
   tmp: ">=0.2.6"
   # @firebase/firestore (firebase 11.2.0 and 12.x) pins grpc-js ~1.9.0, and
   # 1.9.x has no fix for GHSA-m9gg-hp2v-232j (patched only in >=1.13.6).
